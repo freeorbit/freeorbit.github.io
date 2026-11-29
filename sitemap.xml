@@ -1,8 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://freeorbit.org/</loc></url>
+  <url><loc>https://freeorbit.org/assistant/</loc></url>
   <url><loc>https://freeorbit.org/contribute/</loc></url>
+  <url><loc>https://freeorbit.org/downlink/</loc></url>
   <url><loc>https://freeorbit.org/download/</loc></url>
   <url><loc>https://freeorbit.org/privacy/</loc></url>
+  <url><loc>https://freeorbit.org/uplink/</loc></url>
   <url><loc>https://freeorbit.org/why/</loc></url>
 </urlset>
